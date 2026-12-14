@@ -1,0 +1,8 @@
+{
+  "name": "tight",
+  "note": "唯一能干净退出 0 的形状：没有突发额度，两层都紧",
+  "layers": [
+    { "id": "no-burst", "algorithm": "token_bucket", "ratePerSec": 1, "burst": 1 }
+  ],
+  "intent": { "limit": 1, "windowMs": 1000 }
+}

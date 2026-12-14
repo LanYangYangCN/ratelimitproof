@@ -1,0 +1,8 @@
+{
+  "name": "approximate",
+  "note": "滑动窗口计数器：没有精确闭式，上界只是天花板",
+  "layers": [
+    { "id": "weighted-counter", "algorithm": "sliding_window_counter", "limit": 100, "windowMs": 60000 }
+  ],
+  "intent": { "limit": 100, "windowMs": 60000 }
+}

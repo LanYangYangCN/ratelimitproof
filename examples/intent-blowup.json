@@ -1,0 +1,8 @@
+{
+  "name": "intent-blowup",
+  "note": "配置写着 200/分钟，README 写着 60/分钟",
+  "layers": [
+    { "id": "gateway-quota", "algorithm": "fixed_window", "limit": 200, "windowMs": 60000 }
+  ],
+  "intent": { "limit": 60, "windowMs": 60000 }
+}

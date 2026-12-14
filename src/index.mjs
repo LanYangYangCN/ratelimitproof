@@ -1,0 +1,11 @@
+export { SpecError, normalizeConfig, defaultWindows, parseWindows, ALGORITHMS } from './spec.mjs';
+export { createLayer, createStack } from './layers.mjs';
+export { upperBound, domination } from './bounds.mjs';
+export { simulate, candidatePhases, analyzeWindow, analyzeWindows } from './search.mjs';
+export { evaluate, counterDrift } from './verdict.mjs';
+export { replay } from './replay.mjs';
+export { RULES, RULE_BY_CODE, sortFindings } from './rules.mjs';
+export { renderText, renderJson, renderEnvelope, renderRules, renderVerify } from './report.mjs';
+export { displayWidth, padTo, padStartTo } from './text.mjs';
+export { gcd, lcm, ceilDiv, isPosInt, isNonNegInt, clampInt } from './units.mjs';
+export { run } from './cli.mjs';

@@ -1,0 +1,10 @@
+{
+  "name": "edge-stack",
+  "note": "三层真实结构：边缘计数 + 租户令牌桶 + 突发滑窗",
+  "layers": [
+    { "id": "edge-counter", "algorithm": "fixed_window", "limit": 60, "windowMs": 60000 },
+    { "id": "tenant-bucket", "algorithm": "token_bucket", "ratePerSec": 2, "burst": 20 },
+    { "id": "burst-log", "algorithm": "sliding_window_log", "limit": 10, "windowMs": 1000 }
+  ],
+  "intent": { "limit": 60, "windowMs": 60000 }
+}

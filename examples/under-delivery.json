@@ -1,0 +1,9 @@
+{
+  "name": "under-delivery",
+  "note": "两层各自都写 60/分钟，叠加后连 39/分钟都到不了",
+  "layers": [
+    { "id": "edge-counter", "algorithm": "fixed_window", "limit": 60, "windowMs": 60000 },
+    { "id": "tenant-bucket", "algorithm": "token_bucket", "ratePerSec": 0.5, "burst": 10 }
+  ],
+  "intent": { "limit": 60, "windowMs": 60000 }
+}

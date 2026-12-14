@@ -1,0 +1,7 @@
+{
+  "name": "counter-drift",
+  "note": "近似计数器在自己的窗口里就能放进 limit+ 次",
+  "layers": [
+    { "id": "weighted-counter", "algorithm": "sliding_window_counter", "limit": 5, "windowMs": 1000 }
+  ]
+}

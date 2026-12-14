@@ -1,0 +1,9 @@
+{
+  "name": "unresolved",
+  "note": "近似层把 100ms 的问题变成区间：可达 5，上界 9，意图 7 落在中间",
+  "layers": [
+    { "id": "hot-path", "algorithm": "fixed_window", "limit": 1, "windowMs": 10 },
+    { "id": "weighted", "algorithm": "sliding_window_counter", "limit": 5, "windowMs": 1000 }
+  ],
+  "intent": { "limit": 7, "windowMs": 100 }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "dominated",
+  "note": "同窗口同算法，120 那一层永远不会生效",
+  "layers": [
+    { "id": "strict-60", "algorithm": "fixed_window", "limit": 60, "windowMs": 60000 },
+    { "id": "loose-120", "algorithm": "fixed_window", "limit": 120, "windowMs": 60000 }
+  ],
+  "intent": { "limit": 60, "windowMs": 60000 }
+}
